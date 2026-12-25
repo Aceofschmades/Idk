@@ -9,4 +9,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Chat-ipa
-          path: Chat.ipa
+          path: ChatBox.ipa
